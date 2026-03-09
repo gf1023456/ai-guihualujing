@@ -1,0 +1,5 @@
+{
+  "name": "3D Travel Path Generator",
+  "description": "A 3D Earth platform using Cesium to generate travel paths from a start to an end point, featuring an animated object moving along the route.",
+  "requestFramePermissions": []
+}
